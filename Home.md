@@ -9,4 +9,6 @@ The scripts titled are as follows:
 1. Bitcoin Data Exploration (bitstamp)
 2. BTC behaviour patters V1 (Silent value story)
 3. BTC behaviour patters V2 (Transactions' momentum)
-4. BTC behaviour patters V3 (Open price sensitive) 
+4. BTC behaviour patters V3 (Open price sensitive)
+
+Hope you enjoy it. Thanks.
